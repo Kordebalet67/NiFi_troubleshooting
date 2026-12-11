@@ -1,0 +1,32 @@
+# ключи и сертификаты
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*keystore*
+*truststore*
+passwords.txt
+ca/private/
+
+# конфиги с секретами
+nifi.properties
+login-identity-providers.xml
+authorizers.xml
+users.xml
+authorizations.xml
+bootstrap.conf
+flow.json.gz
+
+# бэкапы и логи
+*.bak
+*.bak.*
+*.old
+*.log
+logs/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.env
